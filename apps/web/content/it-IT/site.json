@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Pelo e Contropelo | Toelettatura a Uggiate con Ronago",
+    "description": "Pelo e Contropelo di Beatrice Brevi. Toelettatura per cani e gatti, stripping e rifiniture a forbice. Guarda i contenuti originali e contatta il salone a Uggiate con Ronago."
+  },
+  "brand": {
+    "name": "Pelo e Contropelo",
+    "wordmark": [
+      "Pelo e",
+      "Contropelo"
+    ],
+    "owner": "di Beatrice Brevi",
+    "phone": "+393780622770",
+    "email": "Peloecontropelouggiate@gmail.com",
+    "address": "Via G. Matteotti 31/b, 22029 Uggiate con Ronago (CO)",
+    "whatsapp": "https://wa.me/393780622770",
+    "instagram": "https://www.instagram.com/pelo.e.contropelo.uggiate/",
+    "facebook": "https://www.facebook.com/p/Pelo-e-Contropelo-di-Beatrice-Brevi-61574158198797/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Pelo+e+Contropelo+Via+Matteotti+31+Uggiate+con+Ronago",
+    "mapEmbed": "https://maps.google.com/maps?q=Pelo%20e%20Contropelo%20Via%20Matteotti%2031%20Uggiate%20con%20Ronago&z=15&output=embed",
+    "postal": {
+      "streetAddress": "Via G. Matteotti 31/b",
+      "addressLocality": "Uggiate con Ronago",
+      "postalCode": "22029",
+      "addressRegion": "CO",
+      "addressCountry": "IT"
+    }
+  },
+  "nav": [
+    {
+      "label": "Inizio",
+      "href": "#inizio"
+    },
+    {
+      "label": "Servizi",
+      "href": "#servizi"
+    },
+    {
+      "label": "Il salone",
+      "href": "#salone"
+    },
+    {
+      "label": "Dal profilo",
+      "href": "#lavori"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "title": [
+      "Il suo pelo.",
+      "La nostra passione."
+    ],
+    "text": "Toelettatura per cani e gatti a Uggiate con Ronago.",
+    "action": "Chiedi un appuntamento"
+  },
+  "services": {
+    "title": [
+      "La cura",
+      "del suo",
+      "mantello."
+    ],
+    "text": "Un servizio da concordare con Beatrice, a partire dal tuo animale.",
+    "items": [
+      {
+        "title": "Toelettatura cani",
+        "text": "La cura del pelo dei cani, dal bagno al taglio concordato con il salone.",
+        "photo": "19145879"
+      },
+      {
+        "title": "Toelettatura gatti",
+        "text": "Anche i gatti sono indicati tra gli ospiti del salone. Chiedi modalità e disponibilità.",
+        "photo": "6130975"
+      },
+      {
+        "title": "Stripping",
+        "text": "Una tecnica raccontata nei lavori del profilo, come il video dedicato a Elvis.",
+        "photo": "29821060"
+      },
+      {
+        "title": "Rifinitura a forbice",
+        "text": "I post mostrano rifiniture a forbice e tagli descritti per diversi mantelli.",
+        "photo": "5042849"
+      }
+    ]
+  },
+  "band": {
+    "title": "Il prossimo incontro, in salone.",
+    "text": "Informazioni e appuntamenti con contatto diretto.",
+    "action": "Scrivi a Beatrice"
+  },
+  "feature": {
+    "title": "Pelo e Contropelo.\nDi Beatrice Brevi.",
+    "text": "Una toelettatura per cani e gatti a Uggiate con Ronago. Sul profilo Beatrice racconta il lavoro, i tagli e i piccoli momenti con gli animali in salone.",
+    "action": "Guarda i contenuti originali",
+    "note": "Le immagini di questa pagina sono illustrative. I lavori originali si aprono su Instagram."
+  },
+  "secondary": {
+    "title": "Dal profilo,\ncon il suo contesto.",
+    "text": "Un contenuto del 15 novembre 2025, accreditato in collaborazione con Hydra Italia, presenta Hair Care Bianca. Guarda il video originale e chiedi al salone quali prodotti sono utilizzati oggi.",
+    "action": "Apri il contenuto originale",
+    "url": "https://www.instagram.com/reel/DRE8WEhjP8M/"
+  },
+  "gallery": {
+    "title": "I lavori, dal profilo.",
+    "note": "Miniature illustrative. Apri video e fotografie originali di Pelo e Contropelo: le date e le collaborazioni restano indicate.",
+    "items": [
+      {
+        "code": "Df9co7loUyw",
+        "title": "Elvis · novembre 2026",
+        "context": "Stripping e rifinitura a forbice, dal post originale.",
+        "photo": "19145879",
+        "kind": "video"
+      },
+      {
+        "code": "DRedXLkjLC0",
+        "title": "Paco · novembre 2025",
+        "context": "Il lavoro sul mantello di un Pomerania, con il suo contesto originale.",
+        "photo": "29821060",
+        "kind": "video"
+      },
+      {
+        "code": "DQ-F7RhDNx2",
+        "title": "Anakin · novembre 2025",
+        "context": "Un Pomerania raccontato nel video del profilo.",
+        "photo": "3990438",
+        "kind": "video"
+      },
+      {
+        "code": "DQ69PlnjK19",
+        "title": "Leopold e Jolie · novembre 2025",
+        "context": "Tosatura commerciale e rifiniture a forbice nel contenuto originale.",
+        "photo": "5042849",
+        "kind": "video"
+      },
+      {
+        "code": "DQv5MHrDG4W",
+        "title": "Mia · novembre 2025",
+        "context": "Il taglio Sporting descritto dal profilo, senza indicazioni sanitarie aggiunte.",
+        "photo": "1436139",
+        "kind": "video"
+      },
+      {
+        "code": "DRE8WEhjP8M",
+        "title": "Hydra Italia · novembre 2025",
+        "context": "Contenuto accreditato in collaborazione con Hydra Italia: non è una dichiarazione di disponibilità attuale del prodotto.",
+        "photo": "6130975",
+        "kind": "video"
+      },
+      {
+        "code": "DPI2oUXDMv6",
+        "title": "Io e Nova · settembre 2025",
+        "context": "Fotografia originale dal profilo. La miniatura di questa anteprima è illustrativa.",
+        "photo": "7516099",
+        "kind": "photo"
+      },
+      {
+        "code": "DPI9d8EDFUi",
+        "title": "Dal salone · settembre 2025",
+        "context": "Fotografia originale dal profilo. La miniatura di questa anteprima è illustrativa.",
+        "photo": "20329050",
+        "kind": "photo"
+      }
+    ]
+  },
+  "facts": {
+    "title": "Prima del prossimo appuntamento",
+    "items": [
+      {
+        "title": "Con chi parli",
+        "text": "La bio ufficiale presenta Pelo e Contropelo di Beatrice Brevi."
+      },
+      {
+        "title": "Per cani e gatti",
+        "text": "Descrivi il tuo animale e il servizio desiderato. Le modalità vanno concordate direttamente."
+      },
+      {
+        "title": "I servizi raccontati",
+        "text": "Stripping, rifinitura a forbice e diversi tagli del mantello compaiono nei contenuti originali."
+      },
+      {
+        "title": "Prezzi e tempi",
+        "text": "Chiedi al salone il prezzo della seduta, i tempi e la disponibilità. Nessun listino è confermato in questa anteprima."
+      },
+      {
+        "title": "Un contatto diretto",
+        "text": "Puoi chiamare o scrivere su WhatsApp al +39 378 062 2770, oppure inviare un’e-mail."
+      },
+      {
+        "title": "A Uggiate con Ronago",
+        "text": "Via G. Matteotti 31/b, 22029 Uggiate con Ronago (CO)"
+      }
+    ]
+  },
+  "location": {
+    "title": "Ci trovi a Uggiate con Ronago.",
+    "text": "Via G. Matteotti 31/b, 22029 Uggiate con Ronago (CO)",
+    "action": "Apri le indicazioni",
+    "mapTitle": "Mappa di Pelo e Contropelo a Uggiate con Ronago"
+  },
+  "footer": {
+    "subtitle": "Toelettatura per cani e gatti",
+    "hours": "Per orari aggiornati, prezzi e disponibilità, contatta direttamente il salone.",
+    "note": "Anteprima indipendente e proposta di sito. Fotografie illustrative da Pexels e composizioni originali generate con IA: non identificano necessariamente il salone, il personale o i clienti. I contenuti originali si aprono tramite Instagram.",
+    "docs": "Documentazione",
+    "credit": "Pelo e Contropelo · proposta di sito"
+  },
+  "ui": {
+    "menu": "Menu",
+    "close": "Chiudi",
+    "play": "Apri video",
+    "photo": "Apri fotografia",
+    "preview": "Anteprima illustrativa",
+    "official": "Dal profilo ufficiale",
+    "visit": "Apri su Instagram",
+    "next": "Contenuto successivo",
+    "previous": "Contenuto precedente",
+    "illustration": "Fotografia illustrativa, non un cliente del salone.",
+    "generated": "Animali illustrativi generati con IA, non clienti reali.",
+    "skip": "Vai al contenuto",
+    "phone": "Chiama",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "instagram": "Instagram",
+    "facebook": "Facebook"
+  }
+}

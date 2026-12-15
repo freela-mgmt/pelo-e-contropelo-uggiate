@@ -1,0 +1,80 @@
+{
+  "id": "kireys-pet-salon",
+  "referenceCatalogId": "ref-811efd6c7d45",
+  "source_url": "https://www.kireys.org/",
+  "artReferenceSource": "catalog",
+  "usageCountAtSelection": 2,
+  "reason": "Adequate direct groomer source, tied Kindred2but older usage. Zero-use equipment/food/software/medical-hospital layouts do not match single-groomer verified content. No original-reference media.",
+  "reservation": {
+    "status": "reserved",
+    "reservation": {
+      "reference_id": "ref-811efd6c7d45",
+      "segment": "banho-e-tosa",
+      "project": "sites/pelo-e-contropelo-uggiate",
+      "reserved_at": "2026-12-15T02:20:19.717782+00:00",
+      "expires_at": "2026-12-15T04:20:19.717782+00:00"
+    },
+    "reference": {
+      "id": "ref-811efd6c7d45",
+      "name": "Kireys Mobile Grooming",
+      "site_url": "https://www.kireys.org/",
+      "canonical_url": "https://kireys.org/",
+      "site_status": "verified_live",
+      "analysis_status": "discovered",
+      "verification": {
+        "requested_url": "https://www.kireys.org/",
+        "final_url": "https://www.kireys.org/",
+        "http_status": 200,
+        "content_type": "text/html;charset=utf-8",
+        "title": "Kirey's Pet Salon and Hotel",
+        "site_status": "verified_live",
+        "checked_on": "2026-12-13",
+        "method": "Public HTTP GET, redirect/title/content/block inspection; visual and motion analysis pending",
+        "evidence": "research/reference-library-20261213/live/0a6e62d6f0cd2990048c.html",
+        "bytes": 232620,
+        "curl_exit": 0
+      },
+      "sources": [
+        {
+          "source": "Awwwards",
+          "source_url": "https://www.awwwards.com/sites/kireys-mobile-grooming",
+          "search_url": "https://www.awwwards.com/inspiration_search/grooming/",
+          "query": "grooming",
+          "detail_evidence": "research/reference-library-20261213/sources/03631337ff766901d29a.html",
+          "search_evidence": "research/reference-library-20261213/sources/e43488a20f55202556af.html"
+        }
+      ],
+      "segments": {
+        "banho-e-tosa": {
+          "fit": "direct",
+          "reason": "Curadoria e descri\u00e7\u00e3o relacionadas ao segmento; termo verificado: grooming.",
+          "origin_segment": "banho-e-tosa"
+        },
+        "veterinaria": {
+          "fit": "adjacent",
+          "reason": "Refer\u00eancia adjacente de Banho e tosa; adaptar a estrutura de apresenta\u00e7\u00e3o, oferta e contacto ao briefing, sem copiar conte\u00fado.",
+          "origin_segment": "banho-e-tosa"
+        },
+        "pet-shop": {
+          "fit": "adjacent",
+          "reason": "Refer\u00eancia adjacente de Banho e tosa; adaptar a estrutura de apresenta\u00e7\u00e3o, oferta e contacto ao briefing, sem copiar conte\u00fado.",
+          "origin_segment": "banho-e-tosa"
+        }
+      },
+      "preview_url": "https://assets.awwwards.com/awards/submissions/2021/07/60df3d7c12e8f796014869.jpg",
+      "match": {
+        "fit": "direct",
+        "reason": "Curadoria e descri\u00e7\u00e3o relacionadas ao segmento; termo verificado: grooming.",
+        "origin_segment": "banho-e-tosa"
+      },
+      "usage_count": 2,
+      "usage_projects": [
+        "sites/batuffoli-alla-riscossa-azzano-san-paolo",
+        "sites/da-francesca-pet-barber-boffalora-dadda"
+      ],
+      "reserved_count": 0,
+      "last_used_at": "2026-12-15T02:04:31.404023+00:00"
+    }
+  },
+  "blueprint": "research/reference-engineering/kireys-20261214/blueprint.json"
+}

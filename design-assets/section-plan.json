@@ -1,0 +1,784 @@
+{
+  "mode": "catalog",
+  "segment": "banho-e-tosa",
+  "version": "v1",
+  "versions_reviewed": [
+    {
+      "id": "v1",
+      "name": "Experi\u00eancia e estilo",
+      "strategy": "visual",
+      "objective": "Apresenta\u00e7\u00e3o visual marcante; conduzir da oferta \u00e0 descoberta e ao contato.",
+      "suggested_when": "H\u00e1 m\u00eddia n\u00edtida e autorizada que representa bem a oferta; a primeira impress\u00e3o visual ajuda a decis\u00e3o.",
+      "main_cta": {
+        "label": "Agendar para meu pet",
+        "target": "Vincular a um destino confirmado de agendamento, pedido, cat\u00e1logo ou contato; nunca inventar uma URL."
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "title": "Hero / abertura",
+          "requirement": "required",
+          "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+          "purpose": "Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com v\u00eddeo de banho ou acabamento de tosa real, sem expor animal estressado. Navega\u00e7\u00e3o e texto sobre a m\u00eddia, sem moldura, margens laterais ou cantos arredondados. A proposta de banho e tosa e o CTA \u201cAgendar para meu pet\u201d devem ser leg\u00edveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; n\u00e3o escurecer a cena inteira sem necessidade.",
+          "layout": "fullscreen-background-video",
+          "content_requirements": [
+            "proposta central confirmada",
+            "CTA com destino real",
+            "m\u00eddia adequada ao enquadramento e com origem/licen\u00e7a registrada"
+          ],
+          "composition_prompt": "Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com v\u00eddeo de banho ou acabamento de tosa real, sem expor animal estressado. Navega\u00e7\u00e3o e texto sobre a m\u00eddia, sem moldura, margens laterais ou cantos arredondados. A proposta de banho e tosa e o CTA \u201cAgendar para meu pet\u201d devem ser leg\u00edveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; n\u00e3o escurecer a cena inteira sem necessidade.",
+          "motion": {
+            "pattern": "background-video",
+            "purpose": "Usar um trecho curto e silencioso em loop para apresentar banho, tosa e cuidados est\u00e9ticos para pets.",
+            "prompt": "Usar um trecho curto e silencioso em loop para apresentar banho, tosa e cuidados est\u00e9ticos para pets. Oferecer pausar/reproduzir e pausar fora da viewport; n\u00e3o atrelar o texto \u00e0 dura\u00e7\u00e3o do v\u00eddeo. Carregar v\u00eddeo apenas quando adequado ao dispositivo e \u00e0 conex\u00e3o.",
+            "tools": [
+              "V\u00eddeo HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": true,
+              "loop": true
+            },
+            "mobile": "Priorizar poster n\u00edtido no celular e em economia de dados; se houver v\u00eddeo m\u00f3vel aprovado, fornecer vers\u00e3o leve e controle de pausa.",
+            "reduced_motion": "Usar poster est\u00e1tico correspondente ao v\u00eddeo, sem carregar reprodu\u00e7\u00e3o autom\u00e1tica."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar o v\u00eddeo requerido no briefing, buscar e baixar v\u00eddeo pertinente em bancos online como Pexels, Pixabay ou equivalente, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o e recorte desktop/celular. N\u00e3o trocar v\u00eddeo por foto ou composi\u00e7\u00e3o tipogr\u00e1fica apenas porque n\u00e3o veio no briefing. Identificar stock como ilustrativo e registrar a proced\u00eancia; nunca representar um im\u00f3vel, produto, equipe ou trabalho espec\u00edfico com m\u00eddia de terceiros como se fosse real. Nunca substituir por anima\u00e7\u00e3o SVG/CSS/canvas. Tentar outra fonte se necess\u00e1rio; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. Poster e alternativa para movimento reduzido/conex\u00e3o limitada continuam obrigat\u00f3rios.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Hero / abertura. Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com v\u00eddeo de banho ou acabamento de tosa real, sem expor animal estressado. Navega\u00e7\u00e3o e texto sobre a m\u00eddia, sem moldura, margens laterais ou cantos arredondados. A proposta de banho e tosa e o CTA \u201cAgendar para meu pet\u201d devem ser leg\u00edveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; n\u00e3o escurecer a cena inteira sem necessidade. Movimento: Usar um trecho curto e silencioso em loop para apresentar banho, tosa e cuidados est\u00e9ticos para pets. Oferecer pausar/reproduzir e pausar fora da viewport; n\u00e3o atrelar o texto \u00e0 dura\u00e7\u00e3o do v\u00eddeo. Carregar v\u00eddeo apenas quando adequado ao dispositivo e \u00e0 conex\u00e3o. Celular: Priorizar poster n\u00edtido no celular e em economia de dados; se houver v\u00eddeo m\u00f3vel aprovado, fornecer vers\u00e3o leve e controle de pausa. Movimento reduzido: Usar poster est\u00e1tico correspondente ao v\u00eddeo, sem carregar reprodu\u00e7\u00e3o autom\u00e1tica. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar o v\u00eddeo requerido no briefing, buscar e baixar v\u00eddeo pertinente em bancos online como Pexels, Pixabay ou equivalente, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o e recorte desktop/celular. N\u00e3o trocar v\u00eddeo por foto ou composi\u00e7\u00e3o tipogr\u00e1fica apenas porque n\u00e3o veio no briefing. Identificar stock como ilustrativo e registrar a proced\u00eancia; nunca representar um im\u00f3vel, produto, equipe ou trabalho espec\u00edfico com m\u00eddia de terceiros como se fosse real. Nunca substituir por anima\u00e7\u00e3o SVG/CSS/canvas. Tentar outra fonte se necess\u00e1rio; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. Poster e alternativa para movimento reduzido/conex\u00e3o limitada continuam obrigat\u00f3rios.",
+          "order": 1,
+          "review_id": "banho-e-tosa/v1/hero"
+        },
+        {
+          "id": "services",
+          "type": "services",
+          "title": "Servi\u00e7os",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Usar pain\u00e9is com m\u00eddia pertinente e t\u00edtulos curtos, conduzindo \u00e0 oferta detalhada. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets.",
+          "layout": "visual-category-panels",
+          "content_requirements": [
+            "lista de servi\u00e7os reais",
+            "descri\u00e7\u00f5es e limites do escopo",
+            "canal de consulta/agendamento"
+          ],
+          "composition_prompt": "Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Usar pain\u00e9is com m\u00eddia pertinente e t\u00edtulos curtos, conduzindo \u00e0 oferta detalhada. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets.",
+          "motion": {
+            "pattern": "once-per-section-reveal",
+            "purpose": "Revelar o cont\u00eainer visual uma vez com opacidade e at\u00e9 8px em 240ms; manter todos os links ativos.",
+            "prompt": "Revelar o cont\u00eainer visual uma vez com opacidade e at\u00e9 8px em 240ms; manter todos os links ativos.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Servi\u00e7os. Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Usar pain\u00e9is com m\u00eddia pertinente e t\u00edtulos curtos, conduzindo \u00e0 oferta detalhada. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets. Movimento: Revelar o cont\u00eainer visual uma vez com opacidade e at\u00e9 8px em 240ms; manter todos os links ativos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+          "order": 2,
+          "review_id": "banho-e-tosa/v1/services"
+        },
+        {
+          "id": "gallery",
+          "type": "gallery",
+          "title": "Galeria",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Mostrar registros reais de banho e tosa relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar imagens amplas e altern\u00e2ncia de escalas para dar espa\u00e7o aos detalhes. Identificar stock, render e antes/depois quando usados; n\u00e3o atribuir produ\u00e7\u00e3o de terceiros \u00e0 empresa.",
+          "layout": "large-project-sequence",
+          "content_requirements": [
+            "imagens reais/permitidas",
+            "legendas e contexto",
+            "identifica\u00e7\u00e3o de material ilustrativo"
+          ],
+          "composition_prompt": "Mostrar registros reais de banho e tosa relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar imagens amplas e altern\u00e2ncia de escalas para dar espa\u00e7o aos detalhes. Identificar stock, render e antes/depois quando usados; n\u00e3o atribuir produ\u00e7\u00e3o de terceiros \u00e0 empresa.",
+          "motion": {
+            "pattern": "once-per-block-reveal",
+            "purpose": "Revelar uma vez cada bloco visual com at\u00e9 8px de deslocamento e opacidade em 240ms.",
+            "prompt": "Revelar uma vez cada bloco visual com at\u00e9 8px de deslocamento e opacidade em 240ms. N\u00e3o animar a se\u00e7\u00e3o inteira e depois repetir a entrada nos filhos.",
+            "tools": [
+              "CSS / galeria nativa"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Galeria em uma coluna ou trilho manual; preservar propor\u00e7\u00e3o e permitir ver a m\u00eddia sem corte cr\u00edtico.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Para espa\u00e7os de m\u00eddia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. Para galeria, portf\u00f3lio ou cases que exijam prova de trabalho real, n\u00e3o usar stock como prova de execu\u00e7\u00e3o; manter somente registros reais autorizados e omitir alega\u00e7\u00f5es sem evid\u00eancia.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Galeria. Mostrar registros reais de banho e tosa relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar imagens amplas e altern\u00e2ncia de escalas para dar espa\u00e7o aos detalhes. Identificar stock, render e antes/depois quando usados; n\u00e3o atribuir produ\u00e7\u00e3o de terceiros \u00e0 empresa. Movimento: Revelar uma vez cada bloco visual com at\u00e9 8px de deslocamento e opacidade em 240ms. N\u00e3o animar a se\u00e7\u00e3o inteira e depois repetir a entrada nos filhos. Celular: Galeria em uma coluna ou trilho manual; preservar propor\u00e7\u00e3o e permitir ver a m\u00eddia sem corte cr\u00edtico. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Para espa\u00e7os de m\u00eddia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. Para galeria, portf\u00f3lio ou cases que exijam prova de trabalho real, n\u00e3o usar stock como prova de execu\u00e7\u00e3o; manter somente registros reais autorizados e omitir alega\u00e7\u00f5es sem evid\u00eancia.",
+          "order": 3,
+          "review_id": "banho-e-tosa/v1/gallery"
+        },
+        {
+          "id": "team",
+          "type": "team",
+          "title": "Equipe",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Apresentar equipe de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Trabalhar composi\u00e7\u00e3o ampla com espa\u00e7o para uma hist\u00f3ria curta e verific\u00e1vel. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem.",
+          "layout": "portrait-and-editorial-copy",
+          "content_requirements": [
+            "nomes e fun\u00e7\u00f5es publicados",
+            "retratos autorizados",
+            "qualifica\u00e7\u00f5es somente se verificadas"
+          ],
+          "composition_prompt": "Apresentar equipe de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Trabalhar composi\u00e7\u00e3o ampla com espa\u00e7o para uma hist\u00f3ria curta e verific\u00e1vel. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem.",
+          "motion": {
+            "pattern": "image-reveal",
+            "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos.",
+            "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem hist\u00f3ria confirmada, usar somente descri\u00e7\u00e3o factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. N\u00e3o usar retratos de banco como se fossem membros reais da equipe.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Equipe. Apresentar equipe de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Trabalhar composi\u00e7\u00e3o ampla com espa\u00e7o para uma hist\u00f3ria curta e verific\u00e1vel. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem hist\u00f3ria confirmada, usar somente descri\u00e7\u00e3o factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. N\u00e3o usar retratos de banco como se fossem membros reais da equipe.",
+          "order": 4,
+          "review_id": "banho-e-tosa/v1/team"
+        },
+        {
+          "id": "pricing",
+          "type": "pricing",
+          "title": "Pre\u00e7os, planos ou pacotes",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Apresentar pre\u00e7os, planos ou pacotes publicados de banho e tosa em carrossel horizontal com cards de altura coerente. Cada card mostra pre\u00e7o, periodicidade quando aplic\u00e1vel, inclus\u00f5es e a\u00e7\u00e3o. Para tr\u00eas ou mais op\u00e7\u00f5es, usar setas, posi\u00e7\u00e3o atual e indica\u00e7\u00e3o de conte\u00fado seguinte; manter uma alternativa de compara\u00e7\u00e3o completa.",
+          "layout": "manual-pricing-carousel",
+          "content_requirements": [
+            "valores ou planos publicados e atuais",
+            "itens inclu\u00eddos",
+            "condi\u00e7\u00f5es e periodicidade"
+          ],
+          "composition_prompt": "Apresentar pre\u00e7os, planos ou pacotes publicados de banho e tosa em carrossel horizontal com cards de altura coerente. Cada card mostra pre\u00e7o, periodicidade quando aplic\u00e1vel, inclus\u00f5es e a\u00e7\u00e3o. Para tr\u00eas ou mais op\u00e7\u00f5es, usar setas, posi\u00e7\u00e3o atual e indica\u00e7\u00e3o de conte\u00fado seguinte; manter uma alternativa de compara\u00e7\u00e3o completa.",
+          "motion": {
+            "pattern": "manual-snap-carousel",
+            "purpose": "Construir carrossel din\u00e2mico controlado por arraste, setas e teclado; usar scroll-snap e movimento curto at\u00e9 o card escolhido.",
+            "prompt": "Construir carrossel din\u00e2mico controlado por arraste, setas e teclado; usar scroll-snap e movimento curto at\u00e9 o card escolhido. N\u00e3o girar pre\u00e7os automaticamente nem esconder condi\u00e7\u00f5es durante a leitura.",
+            "tools": [
+              "Scroll nativo + CSS scroll-snap"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Um card principal com pr\u00e9via do pr\u00f3ximo; swipe sem bloquear rolagem vertical, alvos de 44px e op\u00e7\u00e3o de ver todos.",
+            "reduced_motion": "Manter arraste/rolagem nativos e saltar diretamente ao item nas a\u00e7\u00f5es de teclado; sem rolagem suave program\u00e1tica."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem pre\u00e7os p\u00fablicos atuais: omitir a se\u00e7\u00e3o de pre\u00e7os e refor\u00e7ar a consulta do servi\u00e7o/produto no contato; n\u00e3o fabricar valores.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Pre\u00e7os, planos ou pacotes. Apresentar pre\u00e7os, planos ou pacotes publicados de banho e tosa em carrossel horizontal com cards de altura coerente. Cada card mostra pre\u00e7o, periodicidade quando aplic\u00e1vel, inclus\u00f5es e a\u00e7\u00e3o. Para tr\u00eas ou mais op\u00e7\u00f5es, usar setas, posi\u00e7\u00e3o atual e indica\u00e7\u00e3o de conte\u00fado seguinte; manter uma alternativa de compara\u00e7\u00e3o completa. Movimento: Construir carrossel din\u00e2mico controlado por arraste, setas e teclado; usar scroll-snap e movimento curto at\u00e9 o card escolhido. N\u00e3o girar pre\u00e7os automaticamente nem esconder condi\u00e7\u00f5es durante a leitura. Celular: Um card principal com pr\u00e9via do pr\u00f3ximo; swipe sem bloquear rolagem vertical, alvos de 44px e op\u00e7\u00e3o de ver todos. Movimento reduzido: Manter arraste/rolagem nativos e saltar diretamente ao item nas a\u00e7\u00f5es de teclado; sem rolagem suave program\u00e1tica. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem pre\u00e7os p\u00fablicos atuais: omitir a se\u00e7\u00e3o de pre\u00e7os e refor\u00e7ar a consulta do servi\u00e7o/produto no contato; n\u00e3o fabricar valores.",
+          "order": 5,
+          "review_id": "banho-e-tosa/v1/pricing"
+        },
+        {
+          "id": "proof",
+          "type": "proof",
+          "title": "Provas de confian\u00e7a",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Apresentar somente provas verific\u00e1veis de banho e tosa: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o.",
+          "layout": "manual-review-carousel",
+          "content_requirements": [
+            "avalia\u00e7\u00f5es/depoimentos com fonte e autoriza\u00e7\u00e3o quando necess\u00e1ria",
+            "data e origem de n\u00fameros divulgados"
+          ],
+          "composition_prompt": "Apresentar somente provas verific\u00e1veis de banho e tosa: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o.",
+          "motion": {
+            "pattern": "manual-testimonial-carousel",
+            "purpose": "Permitir avan\u00e7ar depoimentos manualmente com setas e swipe, sem autoplay.",
+            "prompt": "Permitir avan\u00e7ar depoimentos manualmente com setas e swipe, sem autoplay.",
+            "tools": [
+              "Scroll nativo + CSS"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem prova p\u00fablica confirmada: omitir, preservando espa\u00e7o para fatos da oferta; nunca preencher com depoimentos fict\u00edcios.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Provas de confian\u00e7a. Apresentar somente provas verific\u00e1veis de banho e tosa: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o. Movimento: Permitir avan\u00e7ar depoimentos manualmente com setas e swipe, sem autoplay. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem prova p\u00fablica confirmada: omitir, preservando espa\u00e7o para fatos da oferta; nunca preencher com depoimentos fict\u00edcios.",
+          "order": 6,
+          "review_id": "banho-e-tosa/v1/proof"
+        },
+        {
+          "id": "contact",
+          "type": "contact",
+          "title": "Contato e pr\u00f3ximo passo",
+          "requirement": "required",
+          "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+          "purpose": "Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+          "layout": "contact-action-panel",
+          "content_requirements": [
+            "canais comerciais publicados/validados",
+            "endere\u00e7o e hor\u00e1rios quando dispon\u00edveis",
+            "destino da a\u00e7\u00e3o principal"
+          ],
+          "composition_prompt": "Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+          "motion": {
+            "pattern": "button-press",
+            "purpose": "Dar feedback de press\u00e3o somente no bot\u00e3o acionado: scale .",
+            "prompt": "Dar feedback de press\u00e3o somente no bot\u00e3o acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsa\u00e7\u00e3o para chamar aten\u00e7\u00e3o.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Contato e pr\u00f3ximo passo. Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso. Movimento: Dar feedback de press\u00e3o somente no bot\u00e3o acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsa\u00e7\u00e3o para chamar aten\u00e7\u00e3o. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+          "order": 7,
+          "review_id": "banho-e-tosa/v1/contact"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "Agenda sem atrito",
+      "strategy": "conversion",
+      "objective": "Reduzir d\u00favidas pr\u00e1ticas e encurtar o caminho at\u00e9 a a\u00e7\u00e3o principal.",
+      "suggested_when": "O visitante precisa escolher uma oferta e entrar em contato rapidamente, com pouca informa\u00e7\u00e3o dispersa.",
+      "main_cta": {
+        "label": "Agendar para meu pet",
+        "target": "Vincular a um destino confirmado de agendamento, pedido, cat\u00e1logo ou contato; nunca inventar uma URL."
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "title": "Hero / abertura",
+          "requirement": "required",
+          "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+          "purpose": "Criar hero de duas \u00e1reas para banho e tosa: \u00e0 esquerda, oferta clara de banho, tosa e cuidados est\u00e9ticos para pets, informa\u00e7\u00e3o pr\u00e1tica essencial e CTA \u201cAgendar para meu pet\u201d; \u00e0 direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir v\u00eddeo ou rolar a p\u00e1gina.",
+          "layout": "split-hero-direct-action",
+          "content_requirements": [
+            "proposta central confirmada",
+            "CTA com destino real",
+            "m\u00eddia adequada ao enquadramento e com origem/licen\u00e7a registrada"
+          ],
+          "composition_prompt": "Criar hero de duas \u00e1reas para banho e tosa: \u00e0 esquerda, oferta clara de banho, tosa e cuidados est\u00e9ticos para pets, informa\u00e7\u00e3o pr\u00e1tica essencial e CTA \u201cAgendar para meu pet\u201d; \u00e0 direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir v\u00eddeo ou rolar a p\u00e1gina.",
+          "motion": {
+            "pattern": "button-press",
+            "purpose": "Aplicar feedback de press\u00e3o nos bot\u00f5es (scale .",
+            "prompt": "Aplicar feedback de press\u00e3o nos bot\u00f5es (scale .97 em 100ms, retorno em 160ms), somente para intera\u00e7\u00e3o por ponteiro/toque; texto e navega\u00e7\u00e3o surgem sem atraso.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Hero / abertura. Criar hero de duas \u00e1reas para banho e tosa: \u00e0 esquerda, oferta clara de banho, tosa e cuidados est\u00e9ticos para pets, informa\u00e7\u00e3o pr\u00e1tica essencial e CTA \u201cAgendar para meu pet\u201d; \u00e0 direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir v\u00eddeo ou rolar a p\u00e1gina. Movimento: Aplicar feedback de press\u00e3o nos bot\u00f5es (scale .97 em 100ms, retorno em 160ms), somente para intera\u00e7\u00e3o por ponteiro/toque; texto e navega\u00e7\u00e3o surgem sem atraso. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o.",
+          "order": 1,
+          "review_id": "banho-e-tosa/v2/hero"
+        },
+        {
+          "id": "services",
+          "type": "services",
+          "title": "Servi\u00e7os",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Apresentar as op\u00e7\u00f5es pela necessidade do visitante, com descri\u00e7\u00e3o, escopo e pr\u00f3ximo passo por item. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets.",
+          "layout": "need-based-service-list",
+          "content_requirements": [
+            "lista de servi\u00e7os reais",
+            "descri\u00e7\u00f5es e limites do escopo",
+            "canal de consulta/agendamento"
+          ],
+          "composition_prompt": "Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Apresentar as op\u00e7\u00f5es pela necessidade do visitante, com descri\u00e7\u00e3o, escopo e pr\u00f3ximo passo por item. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets.",
+          "motion": {
+            "pattern": "instant-disclosure",
+            "purpose": "Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura.",
+            "prompt": "Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura. Feedback de bot\u00e3o em at\u00e9 160ms.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Servi\u00e7os. Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Apresentar as op\u00e7\u00f5es pela necessidade do visitante, com descri\u00e7\u00e3o, escopo e pr\u00f3ximo passo por item. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets. Movimento: Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura. Feedback de bot\u00e3o em at\u00e9 160ms. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+          "order": 2,
+          "review_id": "banho-e-tosa/v2/services"
+        },
+        {
+          "id": "pricing",
+          "type": "pricing",
+          "title": "Pre\u00e7os, planos ou pacotes",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Mostrar os valores publicados de banho e tosa lado a lado, com inclus\u00f5es compar\u00e1veis e condi\u00e7\u00f5es pr\u00f3ximas do pre\u00e7o. Ordenar por necessidade; n\u00e3o inventar selo de mais vendido ou desconto. No celular, empilhar as op\u00e7\u00f5es para facilitar compara\u00e7\u00e3o.",
+          "layout": "pricing-comparison-grid",
+          "content_requirements": [
+            "valores ou planos publicados e atuais",
+            "itens inclu\u00eddos",
+            "condi\u00e7\u00f5es e periodicidade"
+          ],
+          "composition_prompt": "Mostrar os valores publicados de banho e tosa lado a lado, com inclus\u00f5es compar\u00e1veis e condi\u00e7\u00f5es pr\u00f3ximas do pre\u00e7o. Ordenar por necessidade; n\u00e3o inventar selo de mais vendido ou desconto. No celular, empilhar as op\u00e7\u00f5es para facilitar compara\u00e7\u00e3o.",
+          "motion": {
+            "pattern": "static-comparison",
+            "purpose": "Manter valores e inclus\u00f5es est\u00e1ticos.",
+            "prompt": "Manter valores e inclus\u00f5es est\u00e1ticos. Se existir op\u00e7\u00e3o real de periodicidade ou quantidade, atualizar os dados imediatamente; feedback curto apenas no bot\u00e3o acionado.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem pre\u00e7os p\u00fablicos atuais: omitir a se\u00e7\u00e3o de pre\u00e7os e refor\u00e7ar a consulta do servi\u00e7o/produto no contato; n\u00e3o fabricar valores.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Pre\u00e7os, planos ou pacotes. Mostrar os valores publicados de banho e tosa lado a lado, com inclus\u00f5es compar\u00e1veis e condi\u00e7\u00f5es pr\u00f3ximas do pre\u00e7o. Ordenar por necessidade; n\u00e3o inventar selo de mais vendido ou desconto. No celular, empilhar as op\u00e7\u00f5es para facilitar compara\u00e7\u00e3o. Movimento: Manter valores e inclus\u00f5es est\u00e1ticos. Se existir op\u00e7\u00e3o real de periodicidade ou quantidade, atualizar os dados imediatamente; feedback curto apenas no bot\u00e3o acionado. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem pre\u00e7os p\u00fablicos atuais: omitir a se\u00e7\u00e3o de pre\u00e7os e refor\u00e7ar a consulta do servi\u00e7o/produto no contato; n\u00e3o fabricar valores.",
+          "order": 3,
+          "review_id": "banho-e-tosa/v2/pricing"
+        },
+        {
+          "id": "process",
+          "type": "process",
+          "title": "Como funciona",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Explicar o caminho real para agendar para meu pet em banho e tosa: o que informar, como a empresa responde e o pr\u00f3ximo passo. Ajustar o n\u00famero de etapas ao processo real; n\u00e3o prometer confirma\u00e7\u00e3o, prazo ou execu\u00e7\u00e3o autom\u00e1tica sem integra\u00e7\u00e3o.",
+          "layout": "three-step-direct-process",
+          "content_requirements": [
+            "etapas reais de atendimento",
+            "o que o visitante precisa informar",
+            "pr\u00f3ximo passo confirmado"
+          ],
+          "composition_prompt": "Explicar o caminho real para agendar para meu pet em banho e tosa: o que informar, como a empresa responde e o pr\u00f3ximo passo. Ajustar o n\u00famero de etapas ao processo real; n\u00e3o prometer confirma\u00e7\u00e3o, prazo ou execu\u00e7\u00e3o autom\u00e1tica sem integra\u00e7\u00e3o.",
+          "motion": {
+            "pattern": "static-process",
+            "purpose": "Manter etapas e prazos est\u00e1ticos.",
+            "prompt": "Manter etapas e prazos est\u00e1ticos. Bot\u00f5es podem ter feedback de press\u00e3o; n\u00e3o fazer o usu\u00e1rio aguardar uma sequ\u00eancia para acessar contato.",
+            "tools": [
+              "HTML / CSS"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem processo detalhado: mostrar apenas contato e informa\u00e7\u00f5es necess\u00e1rias, sem fabricar etapas.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Como funciona. Explicar o caminho real para agendar para meu pet em banho e tosa: o que informar, como a empresa responde e o pr\u00f3ximo passo. Ajustar o n\u00famero de etapas ao processo real; n\u00e3o prometer confirma\u00e7\u00e3o, prazo ou execu\u00e7\u00e3o autom\u00e1tica sem integra\u00e7\u00e3o. Movimento: Manter etapas e prazos est\u00e1ticos. Bot\u00f5es podem ter feedback de press\u00e3o; n\u00e3o fazer o usu\u00e1rio aguardar uma sequ\u00eancia para acessar contato. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem processo detalhado: mostrar apenas contato e informa\u00e7\u00f5es necess\u00e1rias, sem fabricar etapas.",
+          "order": 4,
+          "review_id": "banho-e-tosa/v2/process"
+        },
+        {
+          "id": "proof",
+          "type": "proof",
+          "title": "Provas de confian\u00e7a",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Apresentar somente provas verific\u00e1veis de banho e tosa: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o.",
+          "layout": "compact-proof-strip",
+          "content_requirements": [
+            "avalia\u00e7\u00f5es/depoimentos com fonte e autoriza\u00e7\u00e3o quando necess\u00e1ria",
+            "data e origem de n\u00fameros divulgados"
+          ],
+          "composition_prompt": "Apresentar somente provas verific\u00e1veis de banho e tosa: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o.",
+          "motion": {
+            "pattern": "static-proof",
+            "purpose": "Manter depoimentos e n\u00fameros parados para leitura; n\u00e3o animar contadores como prova de crescimento.",
+            "prompt": "Manter depoimentos e n\u00fameros parados para leitura; n\u00e3o animar contadores como prova de crescimento.",
+            "tools": [
+              "HTML est\u00e1tico"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem prova p\u00fablica confirmada: omitir, preservando espa\u00e7o para fatos da oferta; nunca preencher com depoimentos fict\u00edcios.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Provas de confian\u00e7a. Apresentar somente provas verific\u00e1veis de banho e tosa: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o. Movimento: Manter depoimentos e n\u00fameros parados para leitura; n\u00e3o animar contadores como prova de crescimento. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem prova p\u00fablica confirmada: omitir, preservando espa\u00e7o para fatos da oferta; nunca preencher com depoimentos fict\u00edcios.",
+          "order": 5,
+          "review_id": "banho-e-tosa/v2/proof"
+        },
+        {
+          "id": "faq",
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Responder d\u00favidas pr\u00e1ticas antes de agendar para meu pet em banho e tosa, principalmente sobre portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta.",
+          "layout": "native-accordion",
+          "content_requirements": [
+            "d\u00favidas pertinentes",
+            "respostas confirmadas sobre a opera\u00e7\u00e3o"
+          ],
+          "composition_prompt": "Responder d\u00favidas pr\u00e1ticas antes de agendar para meu pet em banho e tosa, principalmente sobre portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta.",
+          "motion": {
+            "pattern": "native-accordion",
+            "purpose": "Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro.",
+            "prompt": "Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro. N\u00e3o animar a a\u00e7\u00e3o de teclado nem aplicar movimento de entrada ao conte\u00fado a cada abertura. Feedback de cor pode ser curto.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem perguntas relevantes ou respostas confi\u00e1veis: omitir o bloco.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Perguntas frequentes. Responder d\u00favidas pr\u00e1ticas antes de agendar para meu pet em banho e tosa, principalmente sobre portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta. Movimento: Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro. N\u00e3o animar a a\u00e7\u00e3o de teclado nem aplicar movimento de entrada ao conte\u00fado a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem perguntas relevantes ou respostas confi\u00e1veis: omitir o bloco.",
+          "order": 6,
+          "review_id": "banho-e-tosa/v2/faq"
+        },
+        {
+          "id": "contact",
+          "type": "contact",
+          "title": "Contato e pr\u00f3ximo passo",
+          "requirement": "required",
+          "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+          "purpose": "Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+          "layout": "direct-contact-with-mobile-action",
+          "content_requirements": [
+            "canais comerciais publicados/validados",
+            "endere\u00e7o e hor\u00e1rios quando dispon\u00edveis",
+            "destino da a\u00e7\u00e3o principal"
+          ],
+          "composition_prompt": "Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+          "motion": {
+            "pattern": "button-feedback-and-sticky-action",
+            "purpose": "No celular, permitir a\u00e7\u00e3o de contato fixa apenas se ela n\u00e3o cobrir conte\u00fado, rodap\u00e9 ou teclado; respeitar safe-area.",
+            "prompt": "No celular, permitir a\u00e7\u00e3o de contato fixa apenas se ela n\u00e3o cobrir conte\u00fado, rodap\u00e9 ou teclado; respeitar safe-area. Bot\u00e3o com scale .97 em 100ms e retorno em 160ms; sem pulsa\u00e7\u00e3o infinita.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Contato e pr\u00f3ximo passo. Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso. Movimento: No celular, permitir a\u00e7\u00e3o de contato fixa apenas se ela n\u00e3o cobrir conte\u00fado, rodap\u00e9 ou teclado; respeitar safe-area. Bot\u00e3o com scale .97 em 100ms e retorno em 160ms; sem pulsa\u00e7\u00e3o infinita. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+          "order": 7,
+          "review_id": "banho-e-tosa/v2/contact"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "name": "Portf\u00f3lio e especialistas",
+      "strategy": "exploration",
+      "objective": "Permitir explorar a oferta com contexto, autoria e profundidade editorial.",
+      "suggested_when": "H\u00e1 variedade de ofertas ou trabalhos e conte\u00fado suficiente para explora\u00e7\u00e3o com contexto.",
+      "main_cta": {
+        "label": "Agendar para meu pet",
+        "target": "Vincular a um destino confirmado de agendamento, pedido, cat\u00e1logo ou contato; nunca inventar uma URL."
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "title": "Hero / abertura",
+          "requirement": "required",
+          "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+          "purpose": "Criar abertura editorial para banho e tosa, com t\u00edtulo espec\u00edfico, fotografia autorizada e \u00edndice de explora\u00e7\u00e3o por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Evitar v\u00eddeo autom\u00e1tico; usar composi\u00e7\u00e3o assim\u00e9trica e continuidade com a pr\u00f3xima se\u00e7\u00e3o. Manter CTA \u201cAgendar para meu pet\u201d acess\u00edvel.",
+          "layout": "editorial-photo-and-index",
+          "content_requirements": [
+            "proposta central confirmada",
+            "CTA com destino real",
+            "m\u00eddia adequada ao enquadramento e com origem/licen\u00e7a registrada"
+          ],
+          "composition_prompt": "Criar abertura editorial para banho e tosa, com t\u00edtulo espec\u00edfico, fotografia autorizada e \u00edndice de explora\u00e7\u00e3o por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Evitar v\u00eddeo autom\u00e1tico; usar composi\u00e7\u00e3o assim\u00e9trica e continuidade com a pr\u00f3xima se\u00e7\u00e3o. Manter CTA \u201cAgendar para meu pet\u201d acess\u00edvel.",
+          "motion": {
+            "pattern": "editorial-entry",
+            "purpose": "Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms.",
+            "prompt": "Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms. N\u00e3o animar separadamente cada palavra, nem atrasar links do \u00edndice.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Hero / abertura. Criar abertura editorial para banho e tosa, com t\u00edtulo espec\u00edfico, fotografia autorizada e \u00edndice de explora\u00e7\u00e3o por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Evitar v\u00eddeo autom\u00e1tico; usar composi\u00e7\u00e3o assim\u00e9trica e continuidade com a pr\u00f3xima se\u00e7\u00e3o. Manter CTA \u201cAgendar para meu pet\u201d acess\u00edvel. Movimento: Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms. N\u00e3o animar separadamente cada palavra, nem atrasar links do \u00edndice. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o.",
+          "order": 1,
+          "review_id": "banho-e-tosa/v3/hero"
+        },
+        {
+          "id": "gallery",
+          "type": "gallery",
+          "title": "Galeria",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Mostrar registros reais de banho e tosa relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Organizar por hist\u00f3ria/contexto: pedido, participa\u00e7\u00e3o da empresa e trabalho apresentado, sem inventar resultados. Identificar stock, render e antes/depois quando usados; n\u00e3o atribuir produ\u00e7\u00e3o de terceiros \u00e0 empresa.",
+          "layout": "editorial-project-stories",
+          "content_requirements": [
+            "imagens reais/permitidas",
+            "legendas e contexto",
+            "identifica\u00e7\u00e3o de material ilustrativo"
+          ],
+          "composition_prompt": "Mostrar registros reais de banho e tosa relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Organizar por hist\u00f3ria/contexto: pedido, participa\u00e7\u00e3o da empresa e trabalho apresentado, sem inventar resultados. Identificar stock, render e antes/depois quando usados; n\u00e3o atribuir produ\u00e7\u00e3o de terceiros \u00e0 empresa.",
+          "motion": {
+            "pattern": "manual-gallery",
+            "purpose": "Revelar uma vez cada bloco visual com at\u00e9 8px de deslocamento e opacidade em 240ms.",
+            "prompt": "Revelar uma vez cada bloco visual com at\u00e9 8px de deslocamento e opacidade em 240ms. Na galeria, permitir navega\u00e7\u00e3o manual com scroll-snap e setas; sem rota\u00e7\u00e3o autom\u00e1tica.",
+            "tools": [
+              "CSS / galeria nativa"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Galeria em uma coluna ou trilho manual; preservar propor\u00e7\u00e3o e permitir ver a m\u00eddia sem corte cr\u00edtico.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Para espa\u00e7os de m\u00eddia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. Para galeria, portf\u00f3lio ou cases que exijam prova de trabalho real, n\u00e3o usar stock como prova de execu\u00e7\u00e3o; manter somente registros reais autorizados e omitir alega\u00e7\u00f5es sem evid\u00eancia.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Galeria. Mostrar registros reais de banho e tosa relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Organizar por hist\u00f3ria/contexto: pedido, participa\u00e7\u00e3o da empresa e trabalho apresentado, sem inventar resultados. Identificar stock, render e antes/depois quando usados; n\u00e3o atribuir produ\u00e7\u00e3o de terceiros \u00e0 empresa. Movimento: Revelar uma vez cada bloco visual com at\u00e9 8px de deslocamento e opacidade em 240ms. Na galeria, permitir navega\u00e7\u00e3o manual com scroll-snap e setas; sem rota\u00e7\u00e3o autom\u00e1tica. Celular: Galeria em uma coluna ou trilho manual; preservar propor\u00e7\u00e3o e permitir ver a m\u00eddia sem corte cr\u00edtico. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Para espa\u00e7os de m\u00eddia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. Para galeria, portf\u00f3lio ou cases que exijam prova de trabalho real, n\u00e3o usar stock como prova de execu\u00e7\u00e3o; manter somente registros reais autorizados e omitir alega\u00e7\u00f5es sem evid\u00eancia.",
+          "order": 2,
+          "review_id": "banho-e-tosa/v3/gallery"
+        },
+        {
+          "id": "services",
+          "type": "services",
+          "title": "Servi\u00e7os",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Criar \u00edndice editorial com categorias e liga\u00e7\u00e3o direta \u00e0s p\u00e1ginas ou blocos correspondentes. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets.",
+          "layout": "editorial-category-index",
+          "content_requirements": [
+            "lista de servi\u00e7os reais",
+            "descri\u00e7\u00f5es e limites do escopo",
+            "canal de consulta/agendamento"
+          ],
+          "composition_prompt": "Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Criar \u00edndice editorial com categorias e liga\u00e7\u00e3o direta \u00e0s p\u00e1ginas ou blocos correspondentes. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets.",
+          "motion": {
+            "pattern": "instant-disclosure",
+            "purpose": "Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura.",
+            "prompt": "Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura. Feedback de bot\u00e3o em at\u00e9 160ms.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Servi\u00e7os. Organizar a oferta de banho e tosa por portes, tipos de servi\u00e7o e cuidados inclu\u00eddos, usando somente categorias confirmadas. Criar \u00edndice editorial com categorias e liga\u00e7\u00e3o direta \u00e0s p\u00e1ginas ou blocos correspondentes. Contexto do segmento: banho, tosa e cuidados est\u00e9ticos para pets. Movimento: Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura. Feedback de bot\u00e3o em at\u00e9 160ms. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+          "order": 3,
+          "review_id": "banho-e-tosa/v3/services"
+        },
+        {
+          "id": "team",
+          "type": "team",
+          "title": "Equipe",
+          "requirement": "conditional",
+          "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+          "purpose": "Apresentar equipe de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar sequ\u00eancia editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem.",
+          "layout": "portrait-and-editorial-copy",
+          "content_requirements": [
+            "nomes e fun\u00e7\u00f5es publicados",
+            "retratos autorizados",
+            "qualifica\u00e7\u00f5es somente se verificadas"
+          ],
+          "composition_prompt": "Apresentar equipe de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar sequ\u00eancia editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem.",
+          "motion": {
+            "pattern": "image-reveal",
+            "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos.",
+            "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem hist\u00f3ria confirmada, usar somente descri\u00e7\u00e3o factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. N\u00e3o usar retratos de banco como se fossem membros reais da equipe.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Equipe. Apresentar equipe de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar sequ\u00eancia editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem hist\u00f3ria confirmada, usar somente descri\u00e7\u00e3o factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. N\u00e3o usar retratos de banco como se fossem membros reais da equipe.",
+          "order": 4,
+          "review_id": "banho-e-tosa/v3/team"
+        },
+        {
+          "id": "about",
+          "type": "about",
+          "title": "Sobre a empresa",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Apresentar sobre a empresa de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar sequ\u00eancia editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem.",
+          "layout": "portrait-and-editorial-copy",
+          "content_requirements": [
+            "descri\u00e7\u00e3o factual da empresa",
+            "hist\u00f3ria e diferenciais somente se documentados"
+          ],
+          "composition_prompt": "Apresentar sobre a empresa de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar sequ\u00eancia editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem.",
+          "motion": {
+            "pattern": "image-reveal",
+            "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos.",
+            "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 240,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem hist\u00f3ria confirmada, usar somente descri\u00e7\u00e3o factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. N\u00e3o usar retratos de banco como se fossem membros reais da equipe.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Sobre a empresa. Apresentar sobre a empresa de banho e tosa em texto factual e retratos/imagens autorizados, relacionados a banho, tosa e cuidados est\u00e9ticos para pets. Usar sequ\u00eancia editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar hist\u00f3ria, forma\u00e7\u00e3o, certifica\u00e7\u00f5es, anos de atua\u00e7\u00e3o ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de at\u00e9 8px em 240ms; texto e nomes ficam est\u00e1ticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem hist\u00f3ria confirmada, usar somente descri\u00e7\u00e3o factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o. N\u00e3o usar retratos de banco como se fossem membros reais da equipe.",
+          "order": 5,
+          "review_id": "banho-e-tosa/v3/about"
+        },
+        {
+          "id": "faq",
+          "type": "faq",
+          "title": "Perguntas frequentes",
+          "requirement": "recommended",
+          "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+          "purpose": "Responder d\u00favidas pr\u00e1ticas antes de agendar para meu pet em banho e tosa, principalmente sobre portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta.",
+          "layout": "native-accordion",
+          "content_requirements": [
+            "d\u00favidas pertinentes",
+            "respostas confirmadas sobre a opera\u00e7\u00e3o"
+          ],
+          "composition_prompt": "Responder d\u00favidas pr\u00e1ticas antes de agendar para meu pet em banho e tosa, principalmente sobre portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta.",
+          "motion": {
+            "pattern": "native-accordion",
+            "purpose": "Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro.",
+            "prompt": "Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro. N\u00e3o animar a a\u00e7\u00e3o de teclado nem aplicar movimento de entrada ao conte\u00fado a cada abertura. Feedback de cor pode ser curto.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem perguntas relevantes ou respostas confi\u00e1veis: omitir o bloco.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Perguntas frequentes. Responder d\u00favidas pr\u00e1ticas antes de agendar para meu pet em banho e tosa, principalmente sobre portes, tipos de servi\u00e7o e cuidados inclu\u00eddos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta. Movimento: Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro. N\u00e3o animar a a\u00e7\u00e3o de teclado nem aplicar movimento de entrada ao conte\u00fado a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem perguntas relevantes ou respostas confi\u00e1veis: omitir o bloco.",
+          "order": 6,
+          "review_id": "banho-e-tosa/v3/faq"
+        },
+        {
+          "id": "contact",
+          "type": "contact",
+          "title": "Contato e pr\u00f3ximo passo",
+          "requirement": "required",
+          "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+          "purpose": "Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+          "layout": "contact-action-panel",
+          "content_requirements": [
+            "canais comerciais publicados/validados",
+            "endere\u00e7o e hor\u00e1rios quando dispon\u00edveis",
+            "destino da a\u00e7\u00e3o principal"
+          ],
+          "composition_prompt": "Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+          "motion": {
+            "pattern": "button-press",
+            "purpose": "Dar feedback de press\u00e3o somente no bot\u00e3o acionado: scale .",
+            "prompt": "Dar feedback de press\u00e3o somente no bot\u00e3o acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsa\u00e7\u00e3o para chamar aten\u00e7\u00e3o.",
+            "tools": [
+              "CSS / HTML nativo"
+            ],
+            "parameters": {
+              "duration_ms": 160,
+              "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+              "autoplay": false,
+              "loop": false
+            },
+            "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+            "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+          },
+          "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+          "implementation_prompt": "Segmento: Banho e tosa. Se\u00e7\u00e3o: Contato e pr\u00f3ximo passo. Encerrar o percurso de banho e tosa com o CTA \u201cAgendar para meu pet\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso. Movimento: Dar feedback de press\u00e3o somente no bot\u00e3o acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsa\u00e7\u00e3o para chamar aten\u00e7\u00e3o. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+          "order": 7,
+          "review_id": "banho-e-tosa/v3/contact"
+        }
+      ]
+    }
+  ],
+  "reference": "Kireys existing full engineering",
+  "adaptations": [
+    "Fourverifiedcategories replace unsupportedhotel/transport",
+    "Businessowner/contact andactualofficialfilms replace unsupportedstaff",
+    "DatedHydracollaboration instead of unsupportedsecondaryservice",
+    "Sixfactcards instead of fabricatedtestimonials",
+    "Actual Uggiateaddress/map"
+  ]
+}

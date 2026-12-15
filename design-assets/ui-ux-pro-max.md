@@ -1,0 +1,3 @@
+# Visual direction
+
+Actual pet grooming salon appointments query executedonce forPeloeContropeloUggiate; original output retained. All palettehexandVarelaRound/NunitoSans adoptedfromreturn. FullKireysblueprintownsgeometry/order/motion; otherProMaxfieldsreference_owned. Independentgenericlicensedassetsandoriginalgeneratedanimalcutouts,noreferencefiles.

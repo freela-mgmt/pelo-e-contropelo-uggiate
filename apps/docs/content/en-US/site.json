@@ -1,0 +1,22 @@
+{
+  "title": "Pelo e Contropelo \u2014 independent preview",
+  "description": "Italian T0 grooming/contact proposal with factual source constraints.",
+  "sections": [
+    {
+      "title": "Scope and architecture",
+      "text": "Next.js static web/docs only; no backend/data collection. JSON CMS validated by Zod through CmsPort, JSON adapter, ContentFactory and ConfigManager. infra.cms.provider=json, CONFIG_PROVIDER=json. Separate theme/design-system."
+    },
+    {
+      "title": "Reference and content",
+      "text": "Kireys measured static layout/phone drawer reused, ProMax palette/local VarelaRound/NunitoSans mandatory. Four primary categories, Beatrice direct contact, six native source clips including credited Hydra collaboration, two official photographs. No unsupported medical advice or source-brand photos."
+    },
+    {
+      "title": "Media and access limits",
+      "text": "Two distinct photos/eight decoded complete AV videos; public12grid stable after6scrolls,28Reel links. Native own originals on demand; licensed generic stock/new original AI cutouts illustrative. Raw own files research-only. Public WhatsApp Web compatibility error/highlight signup limits, catalogue unknown. Supplier hours conflict with other mirrors, no primary current hours/prices published."
+    },
+    {
+      "title": "Verification",
+      "text": "Noindex independent proposal. Build/export/direct browser/motion/media/reduced-motion and Lighthouse required. Tests/lint/coverage/Storybook disabled. Publication to freela-mgmt Pages, no establishment contacted."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Motion plan
+
+Emil/ask-emil: sourceKireysstaticlayout(noinventedglobalparallax). Measuredphone75vw/320max300mslinearleftdrawer, interruptionfromcomputedtransform. Nativefocus/Escape/reducedkeyboardinstant. Officialnativeplayerondemand200mspointeropacity/scale. DS160mspressinstantrelease, gatedkeyboard/OSreduce. No infinitepageanimations, film/pageautoplaynotrequired. Findopportunities: onlyspatialstatefeedback, no unrelated3D.
